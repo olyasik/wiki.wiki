@@ -1,7 +1,9 @@
 1. Check whether mongo is installed in Code shell:
+
 `mongo`
 
 2. Install mongodb nodejs driver(client) in Code shell:
+
 `npm install mongodb`
 
 Convert a Standalone to a Replica Set# 
