@@ -24,7 +24,7 @@ https://docs.mongodb.com/manual/tutorial/convert-standalone-to-replica-set/
 
 3. In Mongo shell, use rs.initiate() to initiate the new replica set:
 
-rs.initiate()
+`rs.initiate()`
 
 
 
