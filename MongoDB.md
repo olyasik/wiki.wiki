@@ -6,7 +6,7 @@
 
 `npm install mongodb`
 
-# Convert a Standalone to a Replica Set
+## Convert a Standalone to a Replica Set
 
 1. Shut down the standalone mongod instance in iTerm:
 
