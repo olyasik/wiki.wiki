@@ -6,6 +6,9 @@
 
 `npm install mongodb`
 
+### Queries
+find({note1: {$exists: true}})
+
 ### Convert a Standalone to a Replica Set
 https://docs.mongodb.com/manual/tutorial/convert-standalone-to-replica-set/
 
