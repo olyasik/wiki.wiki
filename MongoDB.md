@@ -6,7 +6,8 @@
 
 `npm install mongodb`
 
-## Convert a Standalone to a Replica Set
+### Convert a Standalone to a Replica Set
+https://docs.mongodb.com/manual/tutorial/convert-standalone-to-replica-set/
 
 1. Shut down the standalone mongod instance in iTerm:
 
@@ -16,6 +17,14 @@
 
 `mkdir /Users/olganee/Development/mongoFiles`
 `mongod --port 27017 --dbpath /Users/olganee/Development/mongoFiles --replSet rs0 --bind_ip localhost`
+
+3. Connect a mongo shell to the mongod instance:
+
+`mongo`
+
+3. In Mongo shell, use rs.initiate() to initiate the new replica set:
+
+
 
 
 
