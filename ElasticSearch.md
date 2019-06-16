@@ -16,7 +16,7 @@ in iTerm:
 `}`
 
 ### update using script using js API:
-bq. bq. let remFields = "'" + testArr.join("','") + "'";
-bq. bq. let scr1 =  `String[] arr = new String[] {${remFields}};\n
-bq. bq. for(int i = 0; i < ${remFieldsLength}; i++)\n
-bq. bq. {ctx._source.remove(arr[i]);} `;
+`let remFields = "'" + testArr.join("','") + "'";\`
+`let scr1 =  `String[] arr = new String[] {${remFields}};\n\`
+`for(int i = 0; i < ${remFieldsLength}; i++)\n\`
+`{ctx._source.remove(arr[i]);} `;\`
